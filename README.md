@@ -19,7 +19,7 @@ The map is built using **Pandas** and **matplotlib**, with data sourced from pub
 ## 🛠 Technologies Used
 
 - **Python** — core programming language
-- **matplotlib/seabotn** — interactive data visualization
+- **matplotlib/seaborn** — interactive data visualization
 - **Pandas** — data processing
 - **Google Colab** — interactive environment 
 
